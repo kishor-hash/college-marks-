@@ -1,10 +1,9 @@
-
 # Student Marks Management System
 
 print("===== STUDENT MARKS MANAGEMENT =====")
 
 # Get student details
-name = input("Enter Student Name: ")
+name = input("Enter Employee Name: ")
 
 # Get subject marks
 python = int(input("Enter Python Marks: "))
@@ -33,7 +32,7 @@ else:
 
 # Display results
 print("\n===== STUDENT RESULT =====")
-print("Student Name:", name)
+print("Employee Name:", name)
 print("Python Marks:", python)
 print("SQL Marks:", sql)
 print("Statistics Marks:", statistics)
@@ -41,4 +40,3 @@ print("Total Marks:", total)
 print("Average:", round(average, 2))
 print("Grade:", grade)
 print("Result:", result)
-
